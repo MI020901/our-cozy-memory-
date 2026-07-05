@@ -1,0 +1,1 @@
+document.getElementById("open").onclick=()=>{document.getElementById("overlay").style.display="none";document.getElementById("content").classList.remove("hidden");};
